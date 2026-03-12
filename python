@@ -1,0 +1,23 @@
+# Program to add two numbers with input validation
+
+def add_numbers(a, b):
+    """Return the sum of two numbers."""
+    return a + b
+
+def main():
+    try:
+        # Take input from the user
+        num1 = float(input("Enter the first number: "))
+        num2 = float(input("Enter the second number: "))
+
+        # Calculate sum
+        result = add_numbers(num1, num2)
+
+        # Display result
+        print(f"The sum of {num1} and {num2} is: {result}")
+
+    except ValueError:
+        print("Invalid input! Please enter numeric values only.")
+
+if __name__ == "__main__":
+    main()
